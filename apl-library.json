@@ -1,0 +1,20 @@
+{
+  "name": "demus_dl",
+  "package": "demus-dl",
+  "version": "1.0.0",
+  "title": "مكتبة demus_dl للغة APL",
+  "description": "مكتبة demus_dl للغة APL. كلمات عربية للغة APL تلف حزمة demus_dl.",
+  "entry": "demus_dl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "demus-dl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "demus_dl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-demus_dl"
+}
